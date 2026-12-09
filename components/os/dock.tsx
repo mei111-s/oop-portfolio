@@ -12,7 +12,7 @@ const apps = [
   { href: "/contact", label: "Contact", icon: Mail },
 ]
 
-export function Dock() {
+export function Dock(){
   const pathname = usePathname()
 
   return (
